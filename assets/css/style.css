@@ -128,12 +128,19 @@ img {
     font-family: "Workbench", monospace;
 }
 
+.cdn {
+    height: 70px !important;
+    display: grid;
+    place-content: center;
+}
+
+
 
 body {
   color:white;
   font-size: 14px;
   /*background-color: #EBEBBE; */
-  background-image: url(../images/stars.jpg);
+  background-image: url(../images/stars.gif);
   font-family: "Noto Sans", sans-serif;
 }
 
